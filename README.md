@@ -10,7 +10,7 @@ hosting.
 ```
 index.html              Página única: aviso, hero, catálogo, "Vende Conmigo", beneficios, nosotras, footer, modales
 css/styles.css          Tema claro (marfil + oro champagne), responsive (960 / 720 / 420 px)
-js/products-data.js     Catálogo: 40 productos (collares / aretes / pulseras)
+js/products-data.js     Catálogo: 93 productos (collares / aretes / pulseras / conjuntos) — Fotos_GC2 + Fotos_GC4
 js/app.js               Filtros, modal de producto, stock en LocalStorage, panel admin, WhatsApp
 images/                 40 fotos de la colección (Fotos_GC2) + portada.jpg (imagen de presentación)
 ```
